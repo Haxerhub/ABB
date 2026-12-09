@@ -1,0 +1,11 @@
+local Games = {
+    [112312722531412] = "https://raw.githubusercontent.com/Haxerhub/Come-para-evolucionar/refs/heads/main/Loader",
+}
+
+local UniversalUrl = "https://raw.githubusercontent.com/Haxerhub/Universal-menu/refs/heads/main/Loader"
+
+local targetUrl = Games[game.PlaceId] or UniversalUrl
+
+local ok, err = pcall(function()
+    loadstring(game:HttpGet(targetUrl))()
+end)
