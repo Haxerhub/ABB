@@ -1,5 +1,6 @@
 local Games = {
     [112312722531412] = "https://raw.githubusercontent.com/Haxerhub/Come-para-evolucionar/refs/heads/main/Loader",
+    [8200787440] = "https://raw.githubusercontent.com/Haxerhub/simulador-de-blobs/refs/heads/main/Loader",
 }
 
 local UniversalUrl = "https://raw.githubusercontent.com/Haxerhub/Universal-menu/refs/heads/main/Loader"
