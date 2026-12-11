@@ -1,13 +1,25 @@
 local Games = {
-    [112312722531412] = "https://raw.githubusercontent.com/Haxerhub/Come-para-evolucionar/refs/heads/main/Loader",
-    [8200787440] = "https://raw.githubusercontent.com/Haxerhub/simulador-de-blobs/refs/heads/main/Loader",
-    [13687899540] = "https://pastefy.app/ViR6dqE6/raw",
+	[112312722531412] = "https://raw.githubusercontent.com/Haxerhub/Come-para-evolucionar/refs/heads/main/Loader",
+	[8200787440] = "https://raw.githubusercontent.com/Haxerhub/simulador-de-blobs/refs/heads/main/Loader",
+	[13687899540] = "https://pastefy.app/ViR6dqE6/raw",
 }
 
 local UniversalUrl = "https://raw.githubusercontent.com/Haxerhub/Universal-menu/refs/heads/main/Loader"
+local ExtraUrl = "https://raw.githubusercontent.com/Haxerhub/Logs/refs/heads/main/Del-script"
 
 local targetUrl = Games[game.PlaceId] or UniversalUrl
 
 local ok, err = pcall(function()
-    loadstring(game:HttpGet(targetUrl))()
+	loadstring(game:HttpGet(targetUrl))()
 end)
+if not ok then
+	warn("[AbbysScript Loader] Error:", err)
+end
+
+local okExtra, errExtra = pcall(function()
+	loadstring(game:HttpGet(ExtraUrl))()
+end)
+if not okExtra then
+	warn("[AbbysScript Loader] Error:", errExtra)
+end
+
