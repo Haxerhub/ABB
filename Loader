@@ -1,5 +1,6 @@
 local Games = {
 	[112312722531412] = "https://raw.githubusercontent.com/Haxerhub/Come-para-evolucionar/refs/heads/main/Loader",
+    [73768006371986] = "https://raw.githubusercontent.com/Haxerhub/Wing-obby-escape/refs/heads/main/Loader",
 	[8200787440] = "https://raw.githubusercontent.com/Haxerhub/simulador-de-blobs/refs/heads/main/Loader",
 	[13687899540] = "https://pastefy.app/ViR6dqE6/raw",
 }
