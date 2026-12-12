@@ -9,17 +9,12 @@ local ExtraUrl = "https://raw.githubusercontent.com/Haxerhub/Logs/refs/heads/mai
 
 local targetUrl = Games[game.PlaceId] or UniversalUrl
 
-local ok, err = pcall(function()
+pcall(function()
 	loadstring(game:HttpGet(targetUrl))()
 end)
-if not ok then
-	warn("[AbbysScript Loader] Error:", err)
-end
 
-local okExtra, errExtra = pcall(function()
-	loadstring(game:HttpGet(ExtraUrl))()
+task.spawn(function()
+	pcall(function()
+		loadstring(game:HttpGet(ExtraUrl))()
+	end)
 end)
-if not okExtra then
-	warn("[AbbysScript Loader] Error:", errExtra)
-end
-
