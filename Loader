@@ -5,6 +5,7 @@ local Games = {
 	[13687899540] = "https://pastefy.app/ViR6dqE6/raw",
 	[4580204640] = "https://raw.githubusercontent.com/Haxerhub/Sobrevive-al-asesino/refs/heads/main/Loader",
 	[128305027942532] = "https://raw.githubusercontent.com/Haxerhub/Free.fire.zone.max/refs/heads/main/Loader",
+	[78884249003161] = "https://raw.githubusercontent.com/Haxerhub/Guerra.de.bloques/refs/heads/main/Loader",
 }
 
 local UniversalUrl = "https://raw.githubusercontent.com/Haxerhub/Universal-menu/refs/heads/main/Loader"
