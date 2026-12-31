@@ -7,6 +7,7 @@ local Games = {
 	[128305027942532] = "https://raw.githubusercontent.com/Haxerhub/Free.fire.zone.max/refs/heads/main/Loader",
 	[78884249003161] = "https://raw.githubusercontent.com/Haxerhub/Guerra.de.bloques/refs/heads/main/Loader",
 	[109983668079237] = "https://raw.githubusercontent.com/Haxerhub/Stealandbrainrot/refs/heads/main/Loader",
+	[121461214257813] = "https://raw.githubusercontent.com/Haxerhub/Ser-un-spc-o-un-guardia/refs/heads/main/Loader",
 }
 
 local UniversalUrl = "https://raw.githubusercontent.com/Haxerhub/Universal-menu/refs/heads/main/Loader"
